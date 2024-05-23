@@ -67,3 +67,19 @@ Parameters:
 * _productData.size=null_ - The size of the product. Defaults to null if not provided.
 * _productData.quantity=null_ - The quantity of the product. Defaults to null if not provided.
 
+
+### `removeProductFromCart`
+
+_Removes a product from the cart._
+
+Parameters:  
+* _productNum_ -The product number to remove (e.g., "1", "2", etc.).
+
+
+### `checkElemText`
+
+_Retrieves an element and asserts its text content._
+
+Parameters:  
+* _element_ -Selector of the element to retrieve.
+* _...texts_ -Expected text content of the element.
