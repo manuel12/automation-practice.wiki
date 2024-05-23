@@ -56,6 +56,14 @@ _Clicks on a navigation section._
 Parameters:  
 * _navSection_ -The navigation section to click (e.g., "women", "dresses", "t-shirts", "blog").
 
-### `???`
+### `addProductToCart`
 
+_Adds a product to the cart._
+
+Parameters:  
+* _productData_ -Data about the product to add to the cart.
+* _productData.productNum_ - The product number to add (1 = first product, 2 = second product, and so on).
+* _productData.color=null_ - The color of the product. Defaults to null if not provided.
+* _productData.size=null_ - The size of the product. Defaults to null if not provided.
+* _productData.quantity=null_ - The quantity of the product. Defaults to null if not provided.
 
