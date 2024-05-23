@@ -23,10 +23,19 @@ Parameters:
 
 ### `signUpUser`
 
+_Signs up a user by filling in the create account form and personal information._
+
+Parameters:  
+* _userCredentials_ -User credentials object containing email, personal information, etc.
+
+
+
+### `loginUser`
+
 _Logs in a user by filling in the login form._
 
 Parameters:  
 * _userCredentials_ -User credentials object containing email and password.
-* _userCredentials.email_ - The user's email address.
-* _userCredentials.password_ - The user's email password.
-* _[testInvalidLogin=false]_ - Flag to indicate whether to test for an invalid login.
+* _userCredentials.email_ -The user's email address.
+* _userCredentials.password_ -The user's password.
+* _[testInvalidLogin=false]_ -Flag to indicate whether to test for an invalid login.
