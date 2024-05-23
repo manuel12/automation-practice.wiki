@@ -1,5 +1,3 @@
-# TEST CASE LIST
-
 ✅ = Automated Test Case implemented
 
 - ✅ TC.01 Register User
