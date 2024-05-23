@@ -39,3 +39,23 @@ Parameters:
 * _userCredentials.email_ -The user's email address.
 * _userCredentials.password_ -The user's password.
 * _[testInvalidLogin=false]_ -Flag to indicate whether to test for an invalid login.
+
+
+
+### `searchProduct`
+
+_Searches for a product using the search box._
+
+Parameters:  
+* _productQuery_ -The query string for the product search.
+
+### `clickNavSection`
+
+_Clicks on a navigation section._
+
+Parameters:  
+* _navSection_ -The navigation section to click (e.g., "women", "dresses", "t-shirts", "blog").
+
+### `???`
+
+
