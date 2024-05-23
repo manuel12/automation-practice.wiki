@@ -1,0 +1,32 @@
+### `fillCreateAccountEmail`
+
+_Fills the email field in the create account form._
+
+Parameters:  
+* _userCredentials_ -User credentials object containing personal information including email.
+* _userCredentials.email_ - The user's email address.
+
+
+### `fillYourPersonalInfo`
+
+_Fills the personal information fields in the create account form._
+
+Parameters:  
+* _userCredentials_ -User credentials object containing personal information.
+* _userCredentials.firstName_ - The user's first name.
+* _userCredentials.lastName_ - The user's last name.
+* _userCredentials.password_ - The user's password.
+* _userCredentials.days_ - The day of birth.
+* _userCredentials.months_ - The month of birth.
+* _userCredentials.years_ - The year of birth.
+
+
+### `signUpUser`
+
+_Logs in a user by filling in the login form._
+
+Parameters:  
+* _userCredentials_ -User credentials object containing email and password.
+* _userCredentials.email_ - The user's email address.
+* _userCredentials.password_ - The user's email password.
+* _[testInvalidLogin=false]_ - Flag to indicate whether to test for an invalid login.
