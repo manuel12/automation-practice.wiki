@@ -18,4 +18,4 @@
 - ✅ TC.16 View & Cart Brand Products
 - ✅ TC.17 Search Products and Verify Cart After Login
 
-[(See test code)](cypress/e2e/automation-practice/automation-practice.cy.js)
+[(See test code)](https://github.com/manuel12/automation-practice/blob/master/cypress/e2e/automation-practice/automation-practice.cy.js)
