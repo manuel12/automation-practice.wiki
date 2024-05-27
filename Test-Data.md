@@ -1,5 +1,5 @@
 ### `user-credentials.json` 
-This is used to test todo descriptions with invalid lengths in  lower and upper boundaries.
+
 ```
 {
   "name": "Testuser",
