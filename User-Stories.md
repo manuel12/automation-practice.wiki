@@ -46,30 +46,45 @@
 
 ## Checkout - Address
 ### As a user I want to be able to choose my preferred delivery address in checkout Address:
+* should allow user to choose delivery address
+
+### As a user I want to be able to choose my delivery address as billing address for tax purposes:
+* should allow user to choose delivery address as billing address
 
 ### As a user I want to be able see my delivery address displayed in checkout Address:
+* should display delivery address details
 
 ### As a user I want to be able to update my delivery address displayed in checkout Address:
+* should allow user to update delivery address details
 
 ### As a user I want to be able see my billing address displayed in checkout Address:
+* should display billing address details
 
 ### As a user I want to be able to update my billing address displayed in checkout Address:
+* should allow user to update billing address details
 
 ### As a user I want to be add a new address in checkout Address:
+* should allow user to add a new address
 
 ### As a user I want to add a comment about my order so that I can give additional information:
+* should allow user to add a comment about the order
 
 ### As a user I want to be able to proceed to the next checkout section:
+* should allow user to continue to next section
 
 ## Checkout - Shipping
 
 ### As I user I want to choose a shipping option for my order so I can select one that best fits my need:
+* should allow user to choose a shipping option
 
 ### As I user I want to see the cost of my selected shipping method so I can know there are no unexpected charges:
+* should display cost of shipping
 
 ### As I user I want to be able to agree to a Terms of Service checkbox so that I can know exactly the terms of my order:
+* should allow user to agree to Terms of Service 
 
 ### As a user I want to be able to proceed to the next checkout section:
+* should allow user to continue to next section
 
 ## Checkout - Payment
 
@@ -86,16 +101,22 @@
 * should display total product price of any item added to cart
 
 ### As a user I want to be able to pay by bank wire so that I can pay in case no other methods are available:
+* should allow the user to pay by bank wire
 
 ### As a user I want to be able to confirm my payment by bank wire that I can complete the order:
+* should allow the user to confirm order by bank wire payment
 
 ### As a user I want to have confirmation my order payed by bank wire is complete so that I can know the order was successful:
+* should display order confirmation 
 
 ### As a user I want to be able to pay by check wire so that I can pay in case no other methods are available:
+* should allow the user to pay by check wire
 
 ### As a user I want to be able to confirm my payment by check so that I can complete the order:
+* should allow the user to confirm order by check wire payment
 
 ### As a user I want to have confirmation my order payed by check  is complete so that I can know the order was successful:
+* should display order confirmation 
 
 ## Shopping Cart
 
