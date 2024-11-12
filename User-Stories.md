@@ -35,6 +35,7 @@
 * should display my invoice address in the shopping cart
 
 ### As a user I want to be able to proceed to the next checkout section:
+* should allow user to continue to next section
 
 ## Checkout - Sign In
 
