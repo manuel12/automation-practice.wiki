@@ -1,4 +1,4 @@
-## Checkout
+## Checkout - Shopping Cart Summary
 
 ### As a user I want to see a clear summary of items in my cart with  details(product name, SKU, size, color, availability, price, discounts, quantity, and total product price(after any discounts are applied)):
 * should display any items added to cart in cart summary
@@ -34,6 +34,13 @@
 ### As a user I want to see my invoice address in the shopping cart summary:
 * should display my invoice address in the shopping cart
 
+## Checkout - Sign In
+
+## Checkout - Address
+
+## Checkout - Shipping
+
+## Checkout - Payment
 
 ## Shopping Cart
 
