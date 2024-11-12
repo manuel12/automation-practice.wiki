@@ -63,7 +63,39 @@
 
 ## Checkout - Shipping
 
+### As I user I want to choose a shipping option for my order so I can select one that best fits my need:
+
+### As I user I want to see the cost of my selected shipping method so I can know there are no unexpected charges:
+
+### As I user I want to be able to agree to a Terms of Service checkbox so that I can know exactly the terms of my order:
+
+### As a user I want to be able to proceed to the next checkout section:
+
 ## Checkout - Payment
+
+### As a user I want to see a clear summary of items in my cart with  details(product name, SKU, size, color, availability, price, discounts, quantity, and total product price(after any discounts are applied)) so I can confirm my order:
+* should display any items added to cart in cart summary
+* should display product name of any item added to cart
+* should display SKU of any item added to cart
+* should display size of any item added to cart
+* should display color of any item added to cart
+* should display availability of any item added to cart
+* should display price of any item added to cart
+* should display discounts of any item added to cart
+* should display quantity of any item added to cart
+* should display total product price of any item added to cart
+
+### As a user I want to be able to pay by bank wire so that I can pay in case no other methods are available:
+
+### As a user I want to be able to confirm my payment by bank wire that I can complete the order:
+
+### As a user I want to have confirmation my order payed by bank wire is complete so that I can know the order was successful:
+
+### As a user I want to be able to pay by check wire so that I can pay in case no other methods are available:
+
+### As a user I want to be able to confirm my payment by check so that I can complete the order:
+
+### As a user I want to have confirmation my order payed by check  is complete so that I can know the order was successful:
 
 ## Shopping Cart
 
