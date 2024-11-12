@@ -12,6 +12,22 @@
 * should display quantity of any item added to cart
 * should display total product price of any item added to cart
 
+### As a user I want to be able to update the quantity of items in the shopping cart summary:
+
+### As a user I want to be able to remove any items in the shopping cart summary:
+
+### As a user I want to see the total price of items in the shopping cart summary:
+
+### As a user I want to see the total price of shipping in the shopping cart summary:
+
+### As a user I want to see the total price of the checkout(total products + total shipping price) in the shopping cart summary:
+
+### As a user I want to see my delivery address in the shopping cart summary:
+
+### As a user I want to see my invoice address in the shopping cart summary:
+
+
+
 ## Shopping Cart
 
 ## Product Detail Page (PDP)
