@@ -99,6 +99,7 @@
 * should display price of any item added to cart
 * should display discounts of any item added to cart
 * should display quantity of any item added to cart
+* should display shipping price of any items added to cart
 * should display total product price of any item added to cart
 
 ### As a user I want to be able to pay by bank wire so that I can pay in case no other methods are available:
