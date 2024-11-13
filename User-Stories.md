@@ -45,6 +45,9 @@
 ### As a logged out user I want the Already Registered? form to appear on checkout so I can log in to my account:
 * should display "Already Registered?" form on checkout Sign In
 
+### As a user I want to be able to proceed to the next checkout section:
+* should allow user to continue to next section
+
 ## Checkout - Address
 ### As a user I want to be able to choose my preferred delivery address in checkout Address:
 * should allow user to choose delivery address
