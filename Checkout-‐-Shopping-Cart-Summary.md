@@ -37,6 +37,8 @@
 ### As a user I want to be able to proceed to the next checkout section:
 * should allow user to continue to next section
 
+[(See test cases)](https://docs.google.com/spreadsheets/d/1kpXr_fUrFI_Shkw83WUotIL5QqlGDOvn_Qg5z7SKuLU/edit?gid=0#gid=0)
+
 ## Checkout - Sign In
 
 ### As a logged out user I want the Create An Account form to appear on checkout so I can create a new account:
@@ -47,6 +49,8 @@
 
 ### As a user I want to be able to proceed to the next checkout section:
 * should allow user to continue to next section
+
+[(See test cases)](https://docs.google.com/spreadsheets/d/1kpXr_fUrFI_Shkw83WUotIL5QqlGDOvn_Qg5z7SKuLU/edit?gid=915695272#gid=915695272)
 
 ## Checkout - Address
 ### As a user I want to be able to choose my preferred delivery address in checkout Address:
@@ -76,6 +80,8 @@
 ### As a user I want to be able to proceed to the next checkout section:
 * should allow user to continue to next section
 
+[(See test cases)](https://docs.google.com/spreadsheets/d/1kpXr_fUrFI_Shkw83WUotIL5QqlGDOvn_Qg5z7SKuLU/edit?gid=920336277#gid=920336277)
+
 ## Checkout - Shipping
 
 ### As I user I want to choose a shipping option for my order so I can select one that best fits my need:
@@ -89,6 +95,8 @@
 
 ### As a user I want to be able to proceed to the next checkout section:
 * should allow user to continue to next section
+
+[(See test cases)](https://docs.google.com/spreadsheets/d/1kpXr_fUrFI_Shkw83WUotIL5QqlGDOvn_Qg5z7SKuLU/edit?gid=2056914532#gid=2056914532)
 
 ## Checkout - Payment
 
@@ -122,3 +130,5 @@
 
 ### As a user I want to have confirmation my order payed by check  is complete so that I can know the order was successful:
 * should display order confirmation 
+
+[(See test cases)](https://docs.google.com/spreadsheets/d/1kpXr_fUrFI_Shkw83WUotIL5QqlGDOvn_Qg5z7SKuLU/edit?gid=1952648824#gid=1952648824)
