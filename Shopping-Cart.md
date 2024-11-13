@@ -7,7 +7,7 @@
 * should display shopping cart dropdown product list when hovering over shopping cart element
 
 ### As a user I want the products in my shopping cart to display their name, quantity, size, color, and price so that I can keep track of their features:
-* should display all products added to the shopping cart in dropdown list including name, quantity, size, color and price.
+* should display all products added to the shopping cart in dropdown list including name, quantity, size, color and price
 
 ### As a user I want to be able to remove products directly from the shopping cart list so that I can take out any products added incorrectly:
 * should allow user to remove any products added to the shopping cart
