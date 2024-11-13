@@ -26,7 +26,7 @@
 * should display the total price of shipping in the shopping cart
 
 ### As a user I want to see the total price of the checkout(total products + total shipping price) in the shopping cart summary so I can ensure there are no unexpected charges:
-* should display the total price of the checkout in the shopping cart
+* should display the total price of the order in the shopping cart
 
 ### As a user I want to see my delivery address in the shopping cart summary so I can confirm correct address:
 * should display my delivery address in the shopping cart
