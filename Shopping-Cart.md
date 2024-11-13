@@ -16,3 +16,4 @@
 * should display the price of shipping in the shopping cart
 
 ### As a user I want to see the total price of my products + shipping in the shopping cart so that I don't get unexpected charges:
+* should display the total price of products + shipping in the shopping cart
