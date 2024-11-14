@@ -18,4 +18,6 @@
 
 ### As a user I want the product detail pages to show the product's price so that I can know how much I will be charged:
 
-### As a user I want the product detail page to show the product quantity as controls to increase or decrease quantity so that I can select as many products as I want:
+### As a user I want the product detail page to show the product quantity and controls to increase or decrease quantity so that I can select as many products as I want:
+
+### As a user I want the product detail page to show the product size and controls to increase or decrease size so that I can select the product best fitted to me:
