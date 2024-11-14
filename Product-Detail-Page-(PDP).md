@@ -45,3 +45,5 @@
 * should display product size
 * should allow the user to increase the product size
 * should allow the user to decrease the product size
+
+[(See test cases)](https://docs.google.com/spreadsheets/d/1kpXr_fUrFI_Shkw83WUotIL5QqlGDOvn_Qg5z7SKuLU/edit?gid=369993529#gid=369993529)
