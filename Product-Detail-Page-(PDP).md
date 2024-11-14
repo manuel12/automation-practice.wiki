@@ -2,7 +2,7 @@
 
 ### As a user I to be able to access product detail pages so that I know all the characteristics of the products:
 
-### As a user I want to see the product's name reference condition and description so that I know the state of the product:
+### As a user I want to see the product's name, reference, condition and description so that I know the state of the product:
 
 ### As a user I want to see if product is in stock or not so that I can know what I can buy:
 
@@ -18,6 +18,6 @@
 
 ### As a user I want to see the product's price so that I can know how much I will be charged:
 
-### As a user I want to see the product quantity and controls to increase or decrease quantity so that I can select as many products as I want:
+### As a user I want to see the product quantity and controls to increase or decrease it so that I can select as many products as I want:
 
-### As a user I want to see the product size and controls to increase or decrease size so that I can select the product best fitted to me:
+### As a user I want to see the product size and controls to increase or decrease it so that I can select the product best fitted to me:
