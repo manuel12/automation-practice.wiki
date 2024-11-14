@@ -17,3 +17,5 @@
 
 ### As a user I want to see the total price of my products + shipping in the shopping cart so that I don't get unexpected charges:
 * should display the total price of products + shipping in the shopping cart
+
+[(See test cases)](https://docs.google.com/spreadsheets/d/1kpXr_fUrFI_Shkw83WUotIL5QqlGDOvn_Qg5z7SKuLU/edit?gid=1537670328#gid=1537670328)
