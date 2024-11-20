@@ -37,7 +37,7 @@
 ### As a user I want to be able to proceed to the next checkout section:
 * should allow user to continue to next section
 
-[(See test cases)](https://docs.google.com/spreadsheets/d/1kpXr_fUrFI_Shkw83WUotIL5QqlGDOvn_Qg5z7SKuLU/edit?gid=0#gid=0)
+[(See test cases)](https://docs.google.com/spreadsheets/d/1kpXr_fUrFI_Shkw83WUotIL5QqlGDOvn_Qg5z7SKuLU/edit?gid=0#gid=0) [(See test code)](https://github.com/manuel12/automation-practice/blob/master/cypress/e2e/automation-practice/checkout-shopping-cart.cy.js)
 
 ## Checkout - Sign In
 
@@ -80,7 +80,7 @@
 ### As a user I want to be able to proceed to the next checkout section:
 * should allow user to continue to next section
 
-[(See test cases)](https://docs.google.com/spreadsheets/d/1kpXr_fUrFI_Shkw83WUotIL5QqlGDOvn_Qg5z7SKuLU/edit?gid=920336277#gid=920336277)
+[(See test cases)](https://docs.google.com/spreadsheets/d/1kpXr_fUrFI_Shkw83WUotIL5QqlGDOvn_Qg5z7SKuLU/edit?gid=920336277#gid=920336277) [(See test code)](https://github.com/manuel12/automation-practice/blob/master/cypress/e2e/automation-practice/checkout-address.cy.js)
 
 ## Checkout - Shipping
 
@@ -96,7 +96,7 @@
 ### As a user I want to be able to proceed to the next checkout section:
 * should allow user to continue to next section
 
-[(See test cases)](https://docs.google.com/spreadsheets/d/1kpXr_fUrFI_Shkw83WUotIL5QqlGDOvn_Qg5z7SKuLU/edit?gid=2056914532#gid=2056914532)
+[(See test cases)](https://docs.google.com/spreadsheets/d/1kpXr_fUrFI_Shkw83WUotIL5QqlGDOvn_Qg5z7SKuLU/edit?gid=2056914532#gid=2056914532) [(See test code)](https://github.com/manuel12/automation-practice/blob/master/cypress/e2e/automation-practice/checkout-shipping.cy.js)
 
 ## Checkout - Payment
 
@@ -131,4 +131,4 @@
 ### As a user I want to have confirmation my order payed by check  is complete so that I can know the order was successful:
 * should display order confirmation 
 
-[(See test cases)](https://docs.google.com/spreadsheets/d/1kpXr_fUrFI_Shkw83WUotIL5QqlGDOvn_Qg5z7SKuLU/edit?gid=1952648824#gid=1952648824)
+[(See test cases)](https://docs.google.com/spreadsheets/d/1kpXr_fUrFI_Shkw83WUotIL5QqlGDOvn_Qg5z7SKuLU/edit?gid=1952648824#gid=1952648824) [(See test code)](https://github.com/manuel12/automation-practice/blob/master/cypress/e2e/automation-practice/checkout-payment.cy.js)
