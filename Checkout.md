@@ -93,6 +93,9 @@
 ### As I user I want to be able to agree to a Terms of Service checkbox so that I can know exactly the terms of my order:
 * should allow user to agree to Terms of Service 
 
+### As I webmaster I want users to have to agree to the Terms of Service in order to proceed so that I can be sure they understand them:
+* should display 'You must agree to the terms of service before continuing' message when trying to continue without agreeing to them.
+
 ### As a user I want to be able to proceed to the next checkout section:
 * should allow user to continue to next section
 
