@@ -3,6 +3,7 @@
 ### As a user I want to see a clear summary of items in my cart with  details(product name, SKU, size, color, availability, price, discounts, quantity, and total product price(after any discounts are applied)) so I can confirm my order:
 * should display all the necessary elements
 * should display any items added to cart in cart summary
+* should display items inside their respective cart elements
 * should display product name of any item added to cart
 * should display SKU of any item added to cart
 * should display size of any item added to cart
