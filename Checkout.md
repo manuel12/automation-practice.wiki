@@ -89,6 +89,7 @@
 ## Checkout - Shipping
 
 ### As I user I want to choose a shipping option for my order so I can select one that best fits my need:
+* should display all the necessary elements
 * should allow user to choose a shipping option
 
 ### As I user I want to see the cost of my selected shipping method so I can know there are no unexpected charges:
