@@ -44,6 +44,7 @@
 ## Checkout - Sign In
 
 ### As a logged out user I want the Create An Account form to appear on checkout so I can create a new account:
+* should display all the necessary elements
 * should display "Create An Account" form on checkout Sign In
 
 ### As a logged out user I want the Already Registered? form to appear on checkout so I can log in to my account:
