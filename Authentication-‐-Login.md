@@ -4,7 +4,7 @@
 * should login with an existing account
 * should preserve previous user data
 
-## As a webmaster I want a user inputting an unregister but valid credentials to be denied access
+## As a webmaster I want a user trying to login unregister but valid credentials to be denied access
 * should not login with an unregistered but valid credentials
 
 ## As a user I want descriptive error labels to be displayed on login form so that I know which data to input
