@@ -116,7 +116,7 @@
 ### As a user I want to be able to pay by bank wire so that I can pay in case no other methods are available:
 * should allow the user to pay by bank wire
 
-### As a user I want to be able to confirm my payment by bank wire that I can complete the order:
-* should allow the user to confirm order by bank wire payment
+### As a user I want to be able to pay by check wire so that I can pay in case no other methods are available:
+* should allow the user to pay by check wire
 
 [(See test cases)](https://docs.google.com/spreadsheets/d/1kpXr_fUrFI_Shkw83WUotIL5QqlGDOvn_Qg5z7SKuLU/edit?gid=1952648824#gid=1952648824) [(See test code)](https://github.com/manuel12/automation-practice/blob/master/cypress/e2e/automation-practice/checkout-payment.cy.js)
