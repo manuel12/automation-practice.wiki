@@ -12,7 +12,7 @@
 ### As a user I want to be able to remove products directly from the shopping cart list so that I can take out any products added incorrectly:
 * should allow user to remove any products added to the shopping cart
 
-### As a user I want to the price of shipping to be displayed in the shopping cart so that I don't get unexpected charges:
+### As a user I want the price of shipping to be displayed in the shopping cart so that I don't get unexpected charges:
 * should display the price of shipping in the shopping cart
 
 ### As a user I want to see the total price of my products + shipping in the shopping cart so that I don't get unexpected charges:
