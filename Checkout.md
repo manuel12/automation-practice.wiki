@@ -57,6 +57,7 @@
 
 ## Checkout - Address
 ### As a user I want to be able to choose my preferred delivery address in checkout Address:
+* should display all the necessary elements
 * should allow user to choose delivery address
 
 ### As a user I want to be able to choose my delivery address as billing address for tax purposes:
