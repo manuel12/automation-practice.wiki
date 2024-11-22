@@ -17,6 +17,7 @@
 # Register
 ## As a user I want to be able to register an account so that I can log in and access my account later
 * should display all the necessary elements
+* should register an account
 
 ## As a user I want descriptive error labels to be displayed on email form so that I know which data to input
 * should display error label 'Invalid email address.' when submitting an invalid email address
