@@ -24,3 +24,5 @@
 
 ## As a user I want descriptive error labels to be displayed on register form so that I know which data to input
 * should display error label 'Email already taken.' when submitting a used email
+* should display error label 'Invalid email address.' when submitting an empty email address
+* should display error label 'Invalid email address.' when submitting an invalid email address
