@@ -20,5 +20,7 @@
 * should display error label 'Invalid email address.' when submitting an invalid email address
 
 ## As a webmaster I want user that try to register with an existing email to be denied access so that they need to add an unique email
+* should not allow user to register with existing email
 
 ## As a user I want descriptive error labels to be displayed on register form so that I know which data to input
+* should display error label 'Email already taken.' when submitting a used email
