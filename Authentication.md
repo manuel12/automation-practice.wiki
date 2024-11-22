@@ -1,6 +1,7 @@
 # Login
 
 ## As a user I want to be able to login with an existing account so that I can preserve my user data
+* should display all the necessary elements
 * should login with an existing account
 * should preserve previous user data
 
@@ -15,6 +16,7 @@
 
 # Register
 ## As a user I want to be able to register an account so that I can log in and access my account later
+* should display all the necessary elements
 
 ## As a user I want descriptive error labels to be displayed on email form so that I know which data to input
 * should display error label 'Invalid email address.' when submitting an invalid email address
@@ -26,3 +28,7 @@
 * should display error label 'Email already taken.' when submitting a used email
 * should display error label 'Invalid email address.' when submitting an empty email address
 * should display error label 'Invalid email address.' when submitting an invalid email address
+* should display error label 'firstname is required.' when submitting an empty first name
+* should display error label 'lastname is required.' when submitting an empty last name
+* should display error label 'passwd is required.' when submitting an empty password
+* should display error label 'passwd is invalid.' when submitting an invalid password
