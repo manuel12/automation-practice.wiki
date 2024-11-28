@@ -15,7 +15,7 @@
 * should display shipping price of any items added to cart
 * should display total product price of any item added to cart
 
-### As a user I want to be able to update the quantity of items in the shopping cart summary so I can correct any issues with quantity:
+## As a user I want to be able to update the quantity of items in the shopping cart summary so I can correct any issues with quantity:
 * should allow the user to update(increasing) the quantity of items in the shopping cart
 * should allow the user to update(decreasing) the quantity of items in the shopping cart
 
