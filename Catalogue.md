@@ -1,5 +1,8 @@
 # Catalogue - Selection Tree
 
+
+-should display all the necessary elements
+
 ## As a user I want the catalogue to display products so that I can see which products are available:
 
 - should display products containers in catalogue
