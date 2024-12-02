@@ -1,5 +1,7 @@
 # Search
 
+- should display all the necessary elements
+
 ## As a user I want to be able to search for the products by name so that I can find them more easily:
 
 - should display search bar on every page of the shop
