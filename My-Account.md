@@ -28,7 +28,7 @@
 
 ## As a logged in user I want to be able to add new addresses to the addresses I already added so that I can have my order delivered or billed elsewhere:
 
-# - should allow user to add new addresses
+  - should allow user to add new addresses
 
 # My Account - My Personal Information
 
