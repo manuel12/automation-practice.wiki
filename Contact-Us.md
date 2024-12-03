@@ -8,3 +8,4 @@
 
 - should display error label 'Invalid email address.' when submitting an empty email address
 - should display error label 'Invalid email address.' when submitting an invalid email address
+- should display error label 'The message cannot be blank.' when submitting an empty message
