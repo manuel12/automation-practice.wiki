@@ -7,5 +7,4 @@
 ## As a customer I want descriptive error labels to be displayed on contact us form so that I know which data to input:
 
 - should display error label 'Invalid email address.' when submitting an empty email address
-
 - should display error label 'Invalid email address.' when submitting an invalid email address
