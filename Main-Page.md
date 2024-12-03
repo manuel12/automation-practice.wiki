@@ -2,17 +2,31 @@
 
 ## As a user, I want to browse the carousel on the main page, so that I can see highlighted or featured products quickly:
 
+- should display carousel on the main page
+
 ## As a user, I want to swipe or click arrows to navigate through the carousel, so that I can explore multiple products or promotions:
+
+- should allow user to navigate through the carousel using arrow buttons
 
 ## As a user, I want the carousel to auto-rotate, so that I see the featured items without manually interacting with it:
 
+- should auto-rotate the carousel
+
 ## As a user, I want to see the sales section beside the carousel, so that I can quickly spot discounted products:
+
+- should display the sales section
 
 ## As a user, I want to click on the Popular tab, so that I can see which products are trending among other customers:
 
+- should display the Popular tab
+
 ## As a customer, I want to click on the Best Sellers tab, so that I can explore products that are highly rated or frequently purchased:
 
+- should display the Best Sellers tab
+
 ## As a user, I want to toggle between the Popular and Best Sellers tabs, so that I can explore both categories without leaving the page:
+
+- should allow the user to toggle between Popular and Best Sellers tabs
 
 
 
