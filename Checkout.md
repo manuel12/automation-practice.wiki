@@ -48,7 +48,6 @@
 - should consider setting a product quantity of a 0 number as invalid
 - should consider setting a product quantity higher than the product's available stock as invalid
 - should consider setting a product quantity of higher than 0 is less than product's available stock as valid
-s 
 
 # Checkout - Sign In
 
