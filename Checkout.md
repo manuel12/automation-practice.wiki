@@ -42,6 +42,12 @@
 
 [(See test cases)](https://docs.google.com/spreadsheets/d/1kpXr_fUrFI_Shkw83WUotIL5QqlGDOvn_Qg5z7SKuLU/edit?gid=0#gid=0) [(See test code)](https://github.com/manuel12/automation-practice/blob/master/cypress/e2e/automation-practice/checkout-shopping-cart.cy.js)
 
+# Checkout - Shopping Cart Summary - EP test cases
+## Product Quantity:
+- should consider setting a product quantity of a minus number as invalid
+- should consider setting a product quantity of a 0 number as invalid
+- should consider setting a product quantity higher than the product's available stock as invalid
+
 # Checkout - Sign In
 
 ## As a logged out user I want the Create An Account form to appear on checkout so I can create a new account:
