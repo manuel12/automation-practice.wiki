@@ -15,6 +15,11 @@
 * should display error label 'Invalid password.' when submitting an invalid password
 
 [(See test cases)](https://docs.google.com/spreadsheets/d/1kpXr_fUrFI_Shkw83WUotIL5QqlGDOvn_Qg5z7SKuLU/edit?gid=664641807#gid=664641807) [(See code)](https://github.com/manuel12/automation-practice/blob/master/cypress/e2e/automation-practice/auth-login.cy.js)
+# Login - EP test cases
+## Login invalid email:
+
+- should consider any email without '@' as invalid
+- should consider any email with '@' as valid
 
 # Register
 ## As a user I want to be able to register an account so that I can log in and access my account later:
@@ -37,3 +42,13 @@
 * should display error label 'passwd is invalid.' when submitting an invalid password
 
 [(See test cases)](https://docs.google.com/spreadsheets/d/1kpXr_fUrFI_Shkw83WUotIL5QqlGDOvn_Qg5z7SKuLU/edit?gid=618115181#gid=618115181) [(See code)](https://github.com/manuel12/automation-practice/blob/master/cypress/e2e/automation-practice/auth-register.cy.js)
+
+# Register - EP test cases
+## Register invalid email:
+
+- should consider any email without '@' as invalid
+- should consider any email with '@' as valid
+
+## Register invalid password:
+- should consider any password with less than 5 characters as invalid
+- should consider any password with 5 characters or more as valid
