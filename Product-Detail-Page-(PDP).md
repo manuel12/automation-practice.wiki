@@ -48,3 +48,10 @@
 * should allow the user to decrease the product size
 
 [(See test cases)](https://docs.google.com/spreadsheets/d/1kpXr_fUrFI_Shkw83WUotIL5QqlGDOvn_Qg5z7SKuLU/edit?gid=369993529#gid=369993529) [(See test code)](https://github.com/manuel12/automation-practice/blob/master/cypress/e2e/automation-practice/product-detail-page-(PDP).cy.js)
+
+# Product Detail Page (PDP) - EP test cases
+## Product Quantity:
+- should consider setting a product quantity of a minus number as invalid
+- should consider setting a product quantity of a 0 number as invalid
+- should consider setting a product quantity higher than the product's available stock as invalid
+- should consider setting a product quantity of higher than 0 is less than product's available stock as valid
