@@ -37,7 +37,7 @@
 ## As a user I want to see my invoice address in the shopping cart summary so I can confirm correct address:
 * should display my invoice address in the shopping cart
 
-###As a user I want to be able to proceed to the next checkout section:
+## As a user I want to be able to proceed to the next checkout section:
 * should allow user to continue to next section
 
 [(See test cases)](https://docs.google.com/spreadsheets/d/1kpXr_fUrFI_Shkw83WUotIL5QqlGDOvn_Qg5z7SKuLU/edit?gid=0#gid=0) [(See test code)](https://github.com/manuel12/automation-practice/blob/master/cypress/e2e/automation-practice/checkout-shopping-cart.cy.js)
@@ -47,6 +47,8 @@
 - should consider setting a product quantity of a minus number as invalid
 - should consider setting a product quantity of a 0 number as invalid
 - should consider setting a product quantity higher than the product's available stock as invalid
+- should consider setting a product quantity of higher than 0 is less than product's available stock as valid
+s 
 
 # Checkout - Sign In
 
