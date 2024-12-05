@@ -47,7 +47,7 @@
 - should consider setting a product quantity of a minus number as invalid
 - should consider setting a product quantity of a 0 number as invalid
 - should consider setting a product quantity higher than the product's available stock as invalid
-- should consider setting a product quantity of higher than 0 is less than product's available stock as valid
+- should consider setting a product quantity of higher than 0 and lower than the product's available stock as valid
 
 
 # Checkout - Shopping Cart Summary - BVA test cases
