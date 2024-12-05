@@ -4,3 +4,7 @@
 
 - should allow user to subscribe to newsletter
 
+# Subscribe- EP test cases
+## Subscribe invalid email:
+- should consider any email without '@' as invalid
+- should consider any email with '@' as valid
