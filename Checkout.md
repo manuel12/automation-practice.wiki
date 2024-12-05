@@ -44,10 +44,10 @@
 
 # Checkout - Shopping Cart Summary - EP test cases
 ## Product Quantity:
-- should consider a product quantity of a minus number as an invalid quantity partition
-- should consider a product quantity of a 0 number as an invalid quantity partition
-- should consider a product quantity higher than the product's available stock as an invalid quantity partition
-- should consider a product quantity of higher than 0 and lower than the product's available stock as a valid quantity partition
+- should a product quantity of a minus number as an invalid quantity partition
+- should a product quantity of a 0 number as an invalid quantity partition
+- should a product quantity higher than the product's available stock as an invalid quantity partition
+- should a product quantity of higher than 0 and lower than the product's available stock as a valid quantity partition
 
 # Checkout - Shopping Cart Summary - BVA test cases
 ## Product Quantity:
