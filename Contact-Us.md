@@ -11,3 +11,11 @@
 - should display error label 'Invalid email address.' when submitting an invalid email address
 - should display error label 'Bad file extension' when uploading a file with .exe extension
 - should display error label 'The message cannot be blank.' when submitting an empty message
+
+# Contact Us- EP test cases
+## Contact Us invalid email:
+
+- should consider any email without '@' as invalid
+- should consider any email with '@' as valid
+- should consider any file with 'exe' extension as invalid
+- should consider any file with 'pdf' extension as valid
