@@ -53,7 +53,7 @@
 - should consider any password with less than 5 characters as invalid
 - should consider any password with 5 characters or more as valid
 
-Register - BVA test cases
+# Register - BVA test cases
 ## Register invalid password:
 
 - should have boundary for invalid partition at 4 characters
