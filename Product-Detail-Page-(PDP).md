@@ -55,3 +55,10 @@
 - should consider setting a product quantity of a 0 number as invalid
 - should consider setting a product quantity higher than the product's available stock as invalid
 - should consider setting a product quantity of higher than 0 is less than product's available stock as valid
+
+# Product Detail Page (PDP) - BVA test cases
+## Product Quantity:
+should have boundary for invalid quantity partition at 0
+should have lower boundary for valid quantity partition at 1
+should have upper boundary for valid quantity partition at 'amount available in stock'
+should have boundary for invalid quantity partition at 'amount available in stock' + 1
