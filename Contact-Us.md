@@ -17,5 +17,5 @@
 
 - should consider any email without '@' as invalid
 - should consider any email with '@' as valid
-- should consider any file with 'exe' extension as invalid
-- should consider any file with 'pdf' extension as valid
+- should consider any file with '.exe' extension as invalid
+- should consider any file with '.pdf' extension as valid
