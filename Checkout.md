@@ -1,6 +1,6 @@
 # Checkout - Shopping Cart Summary
 
-## As a customer, I want to see a clear summary of items in my cart with  details(product name, SKU, size, color, availability, price, discounts, quantity, and total product price(after any discounts are applied)), so that I can confirm my order:
+## As a customer, I want to see a clear summary of items in my cart with  details (product name, SKU, size, color, availability, price, discounts, quantity, and total product price(after any discounts are applied)), so that I can confirm my order:
 * should display all the necessary elements
 * should display any items added to cart in cart summary
 * should display items inside their respective cart elements
@@ -59,11 +59,11 @@
 
 # Checkout - Sign In
 
-## As a logged out customer I want the Create An Account form to appear on checkout, so that I can create a new account:
+## As a logged out customer, I want the 'Create An Account' form to appear on checkout, so that I can create a new account:
 * should display all the necessary elements
 * should display "Create An Account" form on checkout Sign In
 
-## As a logged out customer I want the Already Registered? form to appear on checkout, so that I can log in to my account:
+## As a logged out customer, I want the 'Already Registered?' form to appear on checkout, so that I can log in to my account:
 * should display "Already Registered?" form on checkout Sign In
 
 ## As a customer, I want to be able to proceed to the next checkout section:
@@ -105,17 +105,17 @@
 
 # Checkout - Shipping
 
-## As I customer I want to choose a shipping option for my order, so that I can select one that best fits my need:
+## As a customer, I want to choose a shipping option for my order, so that I can select one that best fits my need:
 * should display all the necessary elements
 * should allow customer to choose a shipping option
 
-## As I customer I want to see the cost of my selected shipping method, so that I can know there are no unexpected charges:
+## As a customer, I want to see the cost of my selected shipping method, so that I can know there are no unexpected charges:
 * should display cost of shipping
 
-## As I customer I want to be able to agree to a Terms of Service checkbox, so that I can know exactly the terms of my order:
+## As a customer, I want to be able to agree to a Terms of Service checkbox, so that I can know exactly the terms of my order:
 * should allow customer to agree to Terms of Service 
 
-## As I webmaster I want customers to have to agree to the Terms of Service in order to proceed, so that I can be sure they understand them:
+## As a webmaster, I want customers to have to agree to the Terms of Service in order to proceed, so that I can be sure they understand them:
 * should display 'You must agree to the terms of service before continuing' message when trying to continue without agreeing to them.
 
 ## As a customer, I want to be able to proceed to the next checkout section:
@@ -125,7 +125,7 @@
 
 # Checkout - Payment
 
-## As a customer, I want to see a clear summary of items in my cart with  details(product name, SKU, size, color, availability, price, discounts, quantity, and total product price(after any discounts are applied)), so that I can confirm my order:
+## As a customer, I want to see a clear summary of items in my cart with  details (product name, SKU, size, color, availability, price, discounts, quantity, and total product price(after any discounts are applied)), so that I can confirm my order:
 * should display any items added to cart in cart summary
 * should display product name of any item added to cart
 * should display SKU of any item added to cart
