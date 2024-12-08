@@ -4,7 +4,7 @@
 
 - should display product category links
 
-## As a customer, I want to find a link to the the store's and company's information , so that I’m aware of the rules of using the platform:
+## As a customer, I want to find a link to the the store's and company's information, so that I’m aware of the rules of using the platform:
 
 - should display Our stores and About us links
 
