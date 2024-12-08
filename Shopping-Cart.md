@@ -1,6 +1,6 @@
 # Shopping Cart - Dropdown List
 
-## As a customer, I want a shopping cart on every page of the catalogue, so that I can keep track of my products:
+## As a customer, I want a shopping cart element on every page of the catalogue, so that I can keep track of my products:
 * should display shopping cart element in all pages of the catalogue
 
 ## As a customer, I want to see a dropdown list of all my products by hovering over shopping cart, so that I can keep track of my products:
