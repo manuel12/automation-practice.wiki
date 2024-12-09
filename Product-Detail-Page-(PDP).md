@@ -1,7 +1,8 @@
 # Product Detail Page (PDP)
 
-## As a customer, I to be able to access product detail pages, so that I know all the characteristics of the products:
 * should display all the necessary elements
+
+## As a customer, I want to be able to access product detail pages, so that I know all the characteristics of the products:
 * should be able to access product detail page by clicking on product image on catalogue
 * should be able to access product detail page by clicking on product name on catalogue
 * should be able to access product detail page by clicking on product 'More' button on catalogue
