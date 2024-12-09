@@ -12,7 +12,7 @@
 * should display product's name, reference, condition and description
 
 ## As a customer, I want to see if product is in stock or not, so that I can know what I can buy:
-* should display 'in stock' text if product is available
+* should display 'In Stock' text if product is available
 * should display 'This product is no longer in stock with those attributes but is available with others.' text if product not available
 * should display 'This product is no longer in stock.' text if product not available
 
