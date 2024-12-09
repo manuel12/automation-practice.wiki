@@ -1,7 +1,9 @@
 # Checkout - Shopping Cart Summary
 
-## As a customer, I want to see a clear summary of items in my cart with  details (product name, SKU, size, color, availability, price, discounts, quantity, and total product price(after any discounts are applied)), so that I can confirm my order:
 * should display all the necessary elements
+
+## As a customer, I want to see a clear summary of items in my cart with  details (product name, SKU, size, color, availability, price, discounts, quantity, and total product price(after any discounts are applied)), so that I can confirm my order:
+
 * should display any items added to cart in cart summary
 * should display items inside their respective cart elements
 * should display product name of any item added to cart
@@ -59,8 +61,9 @@
 
 # Checkout - Sign In
 
-## As a logged out customer, I want the 'Create An Account' form to appear on checkout, so that I can create a new account:
 * should display all the necessary elements
+
+## As a logged out customer, I want the 'Create An Account' form to appear on checkout, so that I can create a new account:
 * should display "Create An Account" form on checkout Sign In
 
 ## As a logged out customer, I want the 'Already Registered?' form to appear on checkout, so that I can log in to my account:
@@ -73,8 +76,9 @@
 
 # Checkout - Address
 
-## As a customer, I want to be able to choose my preferred delivery address in checkout Address:
 * should display all the necessary elements
+
+## As a customer, I want to be able to choose my preferred delivery address in checkout Address:
 * should allow customer to choose delivery address
 
 ## As a customer, I want to be able to choose my delivery address as billing address for tax purposes:
@@ -105,8 +109,9 @@
 
 # Checkout - Shipping
 
-## As a customer, I want to choose a shipping option for my order, so that I can select one that best fits my need:
 * should display all the necessary elements
+
+## As a customer, I want to choose a shipping option for my order, so that I can select one that best fits my need:
 * should allow customer to choose a shipping option
 
 ## As a customer, I want to see the cost of my selected shipping method, so that I can know there are no unexpected charges:
