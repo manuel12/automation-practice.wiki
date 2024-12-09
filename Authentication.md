@@ -1,7 +1,8 @@
 # Login
 
-## As a user, I want to be able to login with an existing account, so that I can preserve my user data:
 * should display all the necessary elements
+
+## As a user, I want to be able to login with an existing account, so that I can preserve my user data:
 * should login with an existing account
 * should preserve previous user data
 
@@ -15,6 +16,7 @@
 * should display error label 'Invalid password.' when submitting an invalid password
 
 [(See test cases)](https://docs.google.com/spreadsheets/d/1kpXr_fUrFI_Shkw83WUotIL5QqlGDOvn_Qg5z7SKuLU/edit?gid=664641807#gid=664641807) [(See code)](https://github.com/manuel12/automation-practice/blob/master/cypress/e2e/automation-practice/auth-login.cy.js)
+
 # Login - EP test cases
 ## Login invalid email:
 
@@ -22,8 +24,10 @@
 - should consider any email with '@' as valid
 
 # Register
-## As a user, I want to be able to register an account, so that I can log in and access my account later:
+
 * should display all the necessary elements
+
+## As a user, I want to be able to register an account, so that I can log in and access my account later:
 * should register an account
 
 ## As a user, I want descriptive error labels to be displayed on email form, so that I know which data to input:
