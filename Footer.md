@@ -6,11 +6,11 @@
 
 ## As a customer, I want to find a link to the the store's and company's information, so that I’m aware of the rules of using the platform:
 
-- should display Our stores and About us links
+- should display 'Our stores' and 'About us' links
 
-## As a customer, I want to find a link to the terms and conditions in the footer, so that I’m aware of the rules of using the platform:
+## As a customer, I want to find a link to the 'Terms and conditions' in the footer, so that I’m aware of the rules of using the platform:
 
-- should display Terms and conditions link
+- should display 'Terms and conditions' link
 
 ## As a customer, I want to view the company’s contact details in the footer, so that I can reach out for help when needed:
 
