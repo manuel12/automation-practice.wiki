@@ -78,25 +78,25 @@
 
 * should display all the necessary elements
 
-## As a customer, I want to be able to choose my preferred delivery address in checkout Address:
+## As a customer, I want to be able to choose my preferred delivery address in checkout 'Address' section:
 * should allow customer to choose delivery address
 
 ## As a customer, I want to be able to choose my delivery address as billing address for tax purposes:
 * should allow customer to choose delivery address as billing address
 
-## As a customer, I want to be able see my delivery address displayed in checkout Address:
+## As a customer, I want to be able see my delivery address displayed in checkout 'Address' section:
 * should display delivery address details
 
-## As a customer, I want to be able to update my delivery address displayed in checkout Address:
+## As a customer, I want to be able to update my delivery address displayed in checkout 'Address' section:
 * should allow customer to update delivery address details
 
-## As a customer, I want to be able see my billing address displayed in checkout Address:
+## As a customer, I want to be able see my billing address displayed in checkout 'Address' section:
 * should display billing address details
 
-## As a customer, I want to be able to update my billing address displayed in checkout Address:
+## As a customer, I want to be able to update my billing address displayed in checkout 'Address' section:
 * should allow customer to update billing address details
 
-## As a customer, I want to be add a new address in checkout Address:
+## As a customer, I want to be add a new address in checkout 'Address' section:
 * should allow customer to add a new address
 
 ## As a customer, I want to add a comment about my order, so that I can give additional information:
