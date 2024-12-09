@@ -64,10 +64,10 @@
 * should display all the necessary elements
 
 ## As a logged out customer, I want the 'Create An Account' form to appear on checkout, so that I can create a new account:
-* should display "Create An Account" form on checkout Sign In
+* should display 'Create An Account' form on checkout 'Sign In' section
 
 ## As a logged out customer, I want the 'Already Registered?' form to appear on checkout, so that I can log in to my account:
-* should display "Already Registered?" form on checkout Sign In
+* should display 'Already Registered?' form on checkout 'Sign In' section
 
 ## As a customer, I want to be able to proceed to the next checkout section:
 * should allow customer to continue to next section
