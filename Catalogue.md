@@ -53,31 +53,31 @@
 
 ## As a customer, I want the catalogue to have a sorting by 'lowest price first', so that I can check products more easily:
 
-- should allow user to filter products by lowest price first
+- should allow user to filter products by 'lowest price first'
 
 ## As a customer, I want the catalogue to have a sorting by 'highest price first', so that I can check products more easily:
 
-- should allow user to filter products by highest price first
+- should allow user to filter products by 'highest price first'
 
 ## As a customer, I want the catalogue to have a sorting by 'product name: A to Z', so that I can check products more easily:
 
-- should allow user to filter products by A to Z
+- should allow user to filter products by 'A to Z'
 
 ## As a customer, I want the catalogue to have a sorting by 'product name: Z to A', so that I can check products more easily:
 
-- should allow user to filter products by Z to A
+- should allow user to filter products by 'Z to A'
 
 ## As a customer, I want the catalogue to have a sorting by 'In Stock', so that I can check products more easily:
 
-- should allow user to filter products by In Stock
+- should allow user to filter products by 'In Stock'
 
 ## As a customer, I want the catalogue to have a sorting by 'lowest reference first', so that I can check products more easily:
 
-- should allow user to filter products by lowest reference first
+- should allow user to filter products by 'lowest reference first'
 
 ## As a customer, I want the catalogue to have a sorting by 'highest reference first', so that I can check products more easily:
 
-- should allow user to filter products by highest reference first
+- should allow user to filter products by 'highest reference first'
 
 # Catalogue - View
 
