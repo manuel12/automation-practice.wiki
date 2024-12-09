@@ -130,6 +130,8 @@
 
 # Checkout - Payment
 
+* should display all the necessary elements
+
 ## As a customer, I want to see a clear summary of items in my cart with  details (product name, SKU, size, color, availability, price, discounts, quantity, and total product price(after any discounts are applied)), so that I can confirm my order:
 * should display any items added to cart in cart summary
 * should display product name of any item added to cart
