@@ -18,15 +18,15 @@
 
 ## As a customer, I want to click on the 'Popular' tab, so that I can see which products are trending among other customers:
 
-- should display the Popular tab
+- should display the 'Popular' tab
 
 ## As a customer, I want to click on the 'Best Sellers' tab, so that I can explore products that are highly rated or frequently purchased:
 
-- should display the Best Sellers tab
+- should display the 'Best Sellers' tab
 
 ## As a customer, I want to toggle between the 'Popular' and 'Best Sellers' tabs, so that I can explore both categories without leaving the page:
 
-- should allow the user to toggle between Popular and Best Sellers tabs
+- should allow the user to toggle between 'Popular' and 'Best Sellers' tabs
 
 
 
