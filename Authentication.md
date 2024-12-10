@@ -31,7 +31,7 @@
 * should register an account
 
 ## As a user, I want descriptive error labels to be displayed on email form, so that I know which data to input:
-* should display error label 'Invalid email address.' when submitting an invalid email address
+* should display error label 'Invalid email address.' when submitting an empty email address
 
 ## As a webmaster, I want user that tries to register with an existing email to be denied access, so that they need to add an unique email:
 * should not allow user to register with existing email
