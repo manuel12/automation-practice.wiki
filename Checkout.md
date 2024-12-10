@@ -14,7 +14,6 @@
 * should display price of any item added to cart
 * should display discounts of any item added to cart
 * should display quantity of any item added to cart
-* should display shipping price of any items added to cart
 * should display total product price of any item added to cart
 
 ## As a customer, I want to be able to update the quantity of items in the shopping cart summary, so that I can correct any issues with quantity:
