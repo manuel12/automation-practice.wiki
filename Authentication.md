@@ -35,6 +35,8 @@ Here is where the user with an existing account can log in. In case a user tries
 
 Here is where the user without an account can come register one. If the user tries to register an account with an already registered email he will be denied access. Also if the user tries to submit and empty or invalid inputs appropriate error messages will be shown.
 
+## User Stories
+
 * should display all the necessary elements
 
 ### As a user, I want to be able to register an account, so that I can log in and access my account later:
