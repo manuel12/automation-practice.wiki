@@ -1,5 +1,21 @@
 # Checkout - Payment
 
+## Description
+
+The fifth and last step of the checkout process. Here the products that are part of the order are displayed again, similar to how they were displayed in the first step(shopping cart), the difference is here the user cannot increase or decrease product quantities or remove products. Here the order products are displayed simply for the user to review them. Again the total price of all products, the price of shipping, and the total price of the order.
+
+In order to finish the order the user has two options: 
+
+'Pay by bank wire' if the user clicks this option he will be redirected to a final screen where the total price of the order will be displayed along other information related to bank wire payments.
+
+'Pay by check wire' if the user clicks this option he will be redirected to a final screen where the total price of the order will be displayed along other information related to check wire payments.
+
+In either case the user can finally complete his order by clicking on the 'I confirm my order button'. Doing this will reload the page and a success message reading 'Your order on My Shop is complete.' will be visible.
+
+Once this is done the order is successfully completed.
+
+## User Stories & Test Cases
+
 * should display all the necessary elements
 
 ### As a customer, I want to see a clear summary of items in my cart with  details (product name, SKU, size, color, availability, price, discounts, quantity, and total product price(after any discounts are applied)), so that I can confirm my order:
