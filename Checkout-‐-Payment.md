@@ -2,7 +2,7 @@
 
 ## Description
 
-The fifth and last step of the checkout process. Here the products that are part of the order are displayed again, similar to how they were displayed in the first step(shopping cart), the difference is here the user cannot increase or decrease product quantities or remove products. Here the order products are displayed simply for the user to review them. Again the total price of all products, the price of shipping, and the total price of the order.
+The fifth and last step of the checkout process. Here the products that are part of the order are displayed again, similar to how they were displayed in the first step(shopping cart), the difference is here the user cannot increase or decrease product quantities or remove products. Here the order products are displayed simply for the user to review them. Again the total price of all products, the price of shipping, and the total price of the order are displayed.
 
 In order to finish the order the user has two options: 
 
