@@ -52,14 +52,14 @@ The section also displays delivery and invoice address for logged in users.
 
 [(See test cases)](https://docs.google.com/spreadsheets/d/1kpXr_fUrFI_Shkw83WUotIL5QqlGDOvn_Qg5z7SKuLU/edit?gid=0#gid=0) [(See test code)](https://github.com/manuel12/automation-practice/blob/master/cypress/e2e/automation-practice/checkout-shopping-cart.cy.js)
 
-# Checkout - Shopping Cart Summary - EP test cases
+# Checkout - Shopping Cart - EP test cases
 ### Product Quantity:
 - should a product quantity of a minus number as an invalid quantity partition
 - should a product quantity of a 0 number as an invalid quantity partition
 - should a product quantity higher than the product's available stock as an invalid quantity partition
 - should a product quantity of higher than 0 and lower than the product's available stock as a valid quantity partition
 
-# Checkout - Shopping Cart Summary - BVA test cases
+# Checkout - Shopping Cart - BVA test cases
 ### Product Quantity:
 - should have boundary for invalid quantity partition  at 0
 - should have lower boundary for valid quantity partition at 1
