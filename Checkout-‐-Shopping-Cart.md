@@ -1,4 +1,4 @@
-# Checkout - Shopping Cart Summary
+# Checkout - Shopping Cart
 
 ## Description
 
