@@ -2,6 +2,13 @@
 
 ## Description
 
+The product detail page serves to show even more information to the user about a specific product. This page shows a larger product image, it shows the product name, description, reference, condition, it shows the product availability (or the lack of product in stock) , it shows social buttons to share the specific product page, it shows a 'send to friend' and a 'print' button.
+
+This page also shows the product's data sheet where the product's composition, styles and properties are displayed.
+
+Finally this page displays the product's price along any discount there might be for the product and the discounted price. The page also displays the product's quantity, size and color, all of which which can be changed using the UI in order to fit the user's preference.
+
+
 ## User Stories & Test Cases
 
 * should display all the necessary elements
