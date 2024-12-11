@@ -1,11 +1,16 @@
 # Search
 
+## Description
+
+The search bar is present in all the pages of the website and it's used to search for specific products.  It has a 'Search' placeholder and also displays search suggestion and autocompletes search terms to help the user find products more easily.
+
+In case the user searches for a none existing product or submits and empty query appropriate error messages are shown.
+
 ## User Stories & Test Case names
 
 - should display all the necessary elements
 
 ### As a customer, I want to be able to search for the products by name, so that I can find them more easily:
-
 - should display search bar on every page of the shop
 - should display placeholder text on search bar
 - should display search suggestions and autocomplete text as user types the search
