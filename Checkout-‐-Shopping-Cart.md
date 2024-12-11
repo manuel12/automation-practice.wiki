@@ -6,9 +6,7 @@ The first step on the checkout process. Here the user is displayed all the produ
 
 The section also displays delivery and invoice address for logged in users.
 
-
-
-## User Stories & Test Case names
+## User Stories & Test Cases
 * should display all the necessary elements
 
 ### As a customer, I want to see a clear summary of items in my cart with  details (product name, SKU, size, color, availability, price, discounts, quantity, and total product price(after any discounts are applied)), so that I can confirm my order:
