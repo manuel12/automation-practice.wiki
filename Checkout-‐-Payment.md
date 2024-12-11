@@ -6,13 +6,13 @@ The fifth and last step of the checkout process. Here the products that are part
 
 In order to finish the order the user has two options: 
 
-'Pay by bank wire' if the user clicks this option he will be redirected to a final screen where the total price of the order will be displayed along other information related to bank wire payments.
+**Pay by bank wire**: if the user clicks this option he will be redirected to a final screen where the total price of the order will be displayed along other information related to bank wire payments.
 
-'Pay by check wire' if the user clicks this option he will be redirected to a final screen where the total price of the order will be displayed along other information related to check wire payments.
+**Pay by check wire**: if the user clicks this option he will be redirected to a final screen where the total price of the order will be displayed along other information related to check wire payments.
 
 In either case the user can finally complete his order by clicking on the 'I confirm my order button'. Doing this will reload the page and a success message reading 'Your order on My Shop is complete.' will be visible.
 
-Once this is done the order is successfully completed.
+Once this success message appears the order is successfully completed.
 
 The user has the option here to check his order history by clicking on a button on the bottom of the page.
 
