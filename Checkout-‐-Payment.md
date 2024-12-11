@@ -14,6 +14,8 @@ In either case the user can finally complete his order by clicking on the 'I con
 
 Once this is done the order is successfully completed.
 
+The user has the option here to check his order history by clicking on a button on the bottom of the page.
+
 ## User Stories & Test Cases
 
 * should display all the necessary elements
