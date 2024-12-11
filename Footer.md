@@ -2,6 +2,13 @@
 
 ## Description
 
+The footer has the clothing categories for easy navigation. It also has the information about the company stores and the 'about us' section.
+
+It has the Terms and Conditions link.
+
+It also has links to the sections in My Account, including user's orders, credit slips, addresses, personal info as well as a link to logout.
+
+
 ## User Stories & Test Cases
 
 ### As a customer, I want to see quick links to product categories in the footer, so that I can navigate the site more easily from any page:
