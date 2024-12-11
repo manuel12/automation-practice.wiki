@@ -10,6 +10,8 @@ Beneath these the price of shipping and the total price of the order is shown.
 
 A button with the text 'Checkout' can redirect the user to such process.
 
+## User Stories & Test Cases
+
 ### As a customer, I want a shopping cart element on every page of the site, so that I can keep track of my products:
 * should display shopping cart element in all pages of the site
 
