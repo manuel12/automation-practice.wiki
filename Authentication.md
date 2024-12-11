@@ -1,4 +1,9 @@
 # Login
+
+## Description
+
+Here is where the user with an existing account can log in. In case a user tries to login with valid but unregistered credentials he will be denied access. Also any empty and invalid inputs the user submits will raise appropriate error messages.
+
 ## User Stories & Test Case names
 
 * should display all the necessary elements
@@ -25,6 +30,10 @@
 - should consider any email with '@' as valid
 
 # Register
+
+## Description
+
+Here is where the user without an account can come register one. If the user tries to register an account with an already registered email he will be denied access. Also if the user tries to submit and empty or invalid inputs appropriate error messages will be shown.
 
 * should display all the necessary elements
 
