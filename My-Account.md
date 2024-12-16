@@ -54,5 +54,5 @@ Here the user can see his personal information and update it if necessary.
 
 - should allow user to view and update personal information
 
-
+[(See test cases)](https://docs.google.com/spreadsheets/d/1F82VFryR4HmJ7CHYxT-tc45QMODHb4Qg2WmHWSZKul4/edit?gid=769487#gid=769487) 
 
