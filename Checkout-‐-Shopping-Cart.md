@@ -48,8 +48,6 @@ The section also displays delivery and invoice address for logged in users.
 ### As a customer, I want to be able to proceed to the next checkout section:
 * should allow customer to continue to next section
 
-[(See test cases)](https://docs.google.com/spreadsheets/d/1kpXr_fUrFI_Shkw83WUotIL5QqlGDOvn_Qg5z7SKuLU/edit?gid=0#gid=0) [(See test code)](https://github.com/manuel12/automation-practice/blob/master/cypress/e2e/automation-practice/checkout-shopping-cart.cy.js)
-
 # Checkout - Shopping Cart - EP test cases
 ### Product Quantity:
 - should a product quantity of a minus number as an invalid quantity partition
@@ -63,3 +61,6 @@ The section also displays delivery and invoice address for logged in users.
 - should have lower boundary for valid quantity partition at 1
 - should have upper boundary for valid quantity partition at 'amount available in stock'
 - should have boundary for invalid quantity partition at 'amount available in stock' + 1
+
+
+[(See test cases)](https://docs.google.com/spreadsheets/d/1kpXr_fUrFI_Shkw83WUotIL5QqlGDOvn_Qg5z7SKuLU/edit?gid=0#gid=0) [(See test code)](https://github.com/manuel12/automation-practice/blob/master/cypress/e2e/automation-practice/checkout-shopping-cart.cy.js)
