@@ -14,3 +14,5 @@ The newsletter subscription input. It allows the user to subscribe to the newsle
 ## Subscribe invalid email:
 - should consider any email without '@' as invalid
 - should consider any email with '@' as valid
+
+[(See test cases)](https://docs.google.com/spreadsheets/d/1F82VFryR4HmJ7CHYxT-tc45QMODHb4Qg2WmHWSZKul4/edit?gid=1329688902#gid=1329688902)
