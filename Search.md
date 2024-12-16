@@ -21,3 +21,5 @@ In case the user searches for a none existing product or submits and empty query
 
 ### As a customer, I want detailed error messages if I didn't input any text on search field, so that I can search for something else:
 - should display error message 'Please enter a search keyword' if search query was empty
+
+[(See test cases)](https://docs.google.com/spreadsheets/d/1kpXr_fUrFI_Shkw83WUotIL5QqlGDOvn_Qg5z7SKuLU/edit?gid=65251933#gid=65251933) [(See code)](https://github.com/manuel12/automation-practice/blob/master/cypress/e2e/automation-practice/search.cy.js)
