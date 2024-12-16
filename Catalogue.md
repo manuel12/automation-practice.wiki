@@ -20,6 +20,8 @@ In the selection tree the user can select different link that represent product 
 
 - should display selection tree and allow user to navigate to different catalogue sections
 
+[(See test cases)](https://docs.google.com/spreadsheets/d/1kpXr_fUrFI_Shkw83WUotIL5QqlGDOvn_Qg5z7SKuLU/edit?gid=384157143#gid=384157143) [(See code)](https://github.com/manuel12/automation-practice/blob/master/cypress/e2e/automation-practice/catalogue-selection-tree.cy.js)
+
 # Catalogue - Filters
 
 ## Description
@@ -64,6 +66,8 @@ The user can filter the products on the catalogue by different features like cat
 
 - should allow user to filter products by price
 
+[(See test cases)](https://docs.google.com/spreadsheets/d/1kpXr_fUrFI_Shkw83WUotIL5QqlGDOvn_Qg5z7SKuLU/edit?gid=981793419#gid=981793419) [(See code)](https://github.com/manuel12/automation-practice/blob/master/cypress/e2e/automation-practice/catalogue-filter.cy.js)
+
 # Catalogue - Sorting
 
 ## Description
@@ -100,6 +104,8 @@ The user can sort products by name, by price or by reference, both in ascending 
 
 - should allow user to filter products by 'highest reference first'
 
+[(See test cases)](https://docs.google.com/spreadsheets/d/1kpXr_fUrFI_Shkw83WUotIL5QqlGDOvn_Qg5z7SKuLU/edit?gid=909546896#gid=909546896) [(See code)](https://github.com/manuel12/automation-practice/blob/master/cypress/e2e/automation-practice/catalogue-sorting.cy.js)
+
 # Catalogue - View
 
 ## Description
@@ -115,4 +121,5 @@ The user can also select how the products of the catalogue are displayed, either
 - should allow user to display products by list view
 - should remember user view preferences after page reload
 
+[(See test cases)](https://docs.google.com/spreadsheets/d/1kpXr_fUrFI_Shkw83WUotIL5QqlGDOvn_Qg5z7SKuLU/edit?gid=1581148983#gid=1581148983) [(See code)](https://github.com/manuel12/automation-practice/blob/master/cypress/e2e/automation-practice/catalogue-view.cy.js)
 
