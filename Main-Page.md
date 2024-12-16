@@ -34,5 +34,5 @@ The main page of the application. It displays the product's carousel with differ
 
 - should allow the user to toggle between 'Popular' and 'Best Sellers' tabs
 
-
+[(See test cases)](https://docs.google.com/spreadsheets/d/1F82VFryR4HmJ7CHYxT-tc45QMODHb4Qg2WmHWSZKul4/edit?gid=910346214#gid=910346214)
 
