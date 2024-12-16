@@ -26,3 +26,5 @@ It also has links to the sections in My Account, including user's orders, credit
 ### As a customer, I want to view the company’s contact details in the footer, so that I can reach out for help when needed:
 
 - should display company contact details
+
+[(See test cases)](https://docs.google.com/spreadsheets/d/1F82VFryR4HmJ7CHYxT-tc45QMODHb4Qg2WmHWSZKul4/edit?gid=0#gid=0)
