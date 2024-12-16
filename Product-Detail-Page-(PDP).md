@@ -59,8 +59,6 @@ Finally this page displays the product's price along any discount there might be
 * should allow the user to increase the product size
 * should allow the user to decrease the product size
 
-[(See test cases)](https://docs.google.com/spreadsheets/d/1kpXr_fUrFI_Shkw83WUotIL5QqlGDOvn_Qg5z7SKuLU/edit?gid=369993529#gid=369993529) [(See test code)](https://github.com/manuel12/automation-practice/blob/master/cypress/e2e/automation-practice/product-detail-page-(PDP).cy.js)
-
 # Product Detail Page (PDP) - EP test cases
 ### Product Quantity:
 - should consider a product quantity of a minus number as an invalid quantity partition
@@ -74,3 +72,5 @@ Finally this page displays the product's price along any discount there might be
 * should have lower boundary for valid quantity partition at 1
 * should have upper boundary for valid quantity partition at 'amount available in stock'
 * should have boundary for invalid quantity partition at 'amount available in stock' + 1
+
+[(See test cases)](https://docs.google.com/spreadsheets/d/1kpXr_fUrFI_Shkw83WUotIL5QqlGDOvn_Qg5z7SKuLU/edit?gid=369993529#gid=369993529) [(See test code)](https://github.com/manuel12/automation-practice/blob/master/cypress/e2e/automation-practice/product-detail-page-(PDP).cy.js)
