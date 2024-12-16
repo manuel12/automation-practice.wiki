@@ -26,3 +26,5 @@ In case the user submits any invalid or empty information in the inputs appropri
 - should consider any email with '@' as valid
 - should consider any file with '.exe' extension as invalid
 - should consider any file with '.pdf' extension as valid
+
+[(See test cases)](https://docs.google.com/spreadsheets/d/1F82VFryR4HmJ7CHYxT-tc45QMODHb4Qg2WmHWSZKul4/edit?gid=867890741#gid=867890741)
