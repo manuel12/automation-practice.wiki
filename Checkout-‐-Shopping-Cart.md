@@ -39,6 +39,10 @@ The section also displays delivery and invoice address for logged in users.
 ### As a customer, I want to see the total price of the order(total products + total shipping price) in the shopping cart summary, so that I can ensure there are no unexpected charges:
 * should display the total price of the order in the shopping cart
 
+### As a customer, I want the total price of the order to be correctly updated when changing product quantity, so that I can ensure there are no unexpected charges:
+* should update total order price after increasing product quantity
+* should update total order price after decreasing product quantity
+
 ### As a customer, I want to see my delivery address in the shopping cart summary, so that I can confirm correct address:
 * should display my delivery address in the shopping cart
 
