@@ -1,4 +1,5 @@
 # Smoke test cases:
+* should load main page successfully
 * should validate user login and logout functionality
 * should ensure product search returns relevant results
 * should confirm adding a product to the shopping cart
